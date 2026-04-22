@@ -1,0 +1,94 @@
+.question {
+    border-bottom: 2px solid #b8d4b2;
+    text-align: justify;
+    margin: 2rem 0;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  .answer-card {
+    text-align: justify;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 2rem 0 1.5rem;
+    padding-right: 1rem;
+    color: #333;
+  }
+
+  .solution {
+    font-size: 1rem !important;
+    margin: 1.5rem 0;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  .button-answer {
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 1.5rem 0;
+    text-align: center;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  .closed-solution {
+    background-color: #ffffff;
+  }
+  
+  .closed-solution:hover {
+    background-color: #b8d4b2;
+    border-color: #b8d4b2;
+    color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .opened-solution {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    border: 1px solid #e0e0e0;
+  }
+
+  /* Task tag styles */
+  .round-border {
+    background: #f8f9fa;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    margin: 0.25rem;
+    user-select: none;
+  }
+
+  .round-border:hover {
+    background: #b8d4b2;
+    border-color: #b8d4b2;
+    color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .round-border:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Add smooth transition for MathJax elements */
+  .MathJax {
+    transition: all 0.3s ease;
+  }

@@ -1,0 +1,15 @@
+.taskButton {
+  width: 100%;
+  margin-bottom: 15px;
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.taskButton:hover {
+  background: #e0e0e0;
+}

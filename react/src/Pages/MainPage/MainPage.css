@@ -1,0 +1,459 @@
+@font-face {
+  font-family: Xanmono;
+  src: url("../../fonts/Xanmono.ttf") format("truetype");
+}
+.main-page-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.main-page-wrapper::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("background-design.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  opacity: 0.3;
+  z-index: -1;
+  transform: translateZ(0);
+}
+:root {
+  --top-menu-height: 70px;
+}
+
+.slogan,
+.description,
+.second,
+.abilities {
+  max-width: 1280px;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  /* margin-left: 0; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  scroll-snap-align: start;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.slogan {
+  z-index: 4;
+  text-align: center;
+}
+
+.description {
+  z-index: 3;
+}
+
+.companies {
+  z-index: 2;
+}
+
+.abilities {
+  z-index: 1;
+}
+
+.slogan-h1 {
+  font-size: 96px;
+  font-weight: 900;
+  margin-bottom: 20px;
+  text-align: left;
+  font-family: "Xanmono", sans-serif;
+}
+
+.slogan .prepare {
+  background-color: #7fbc72;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.slogan .prepare:hover {
+  background-color: #73b664;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.description {
+  align-items: flex-start;
+  padding-left: 10%;
+}
+
+.description-h1 {
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font: Montserrat;
+}
+
+.description-p {
+  font-size: 1.2em;
+  max-width: 60%;
+  font-family: Xanmono;
+}
+.second-h1 {
+  text-align: center;
+  align-items: center;
+  font-size: 64px;
+  line-height: 1;
+  font: Montserrat;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  background: transparent;
+  min-height: 400px;
+}
+.card {
+  width: 200px;
+  height: 150px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease-out;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3em;
+  color: white;
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: translateY(-30px);
+}
+
+.expanded-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: #7fbc7276;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover .expanded-content {
+  transform: translateY(0);
+}
+
+.expanded-content h3 {
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+.expanded-content p {
+  font-size: 0.8em;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.microsoft-card {
+  background-color: #7fbc72;
+  flex-direction: column;
+}
+
+.google-card {
+  background-color: #7fbc72;
+  flex-direction: column;
+}
+
+.yandex-card {
+  background-color: #7fbc72;
+  flex-direction: column;
+}
+
+.expanded {
+  width: 300px;
+  height: 250px;
+  font-size: 14px;
+}
+
+.yandex-card-top {
+  width: 100%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.abilities {
+  text-align: center;
+}
+.abilities-h1 {
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font: Montserrat;
+}
+body {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+}
+.abilities .abilities-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1280px;
+}
+
+.abilities .abilities-cards div {
+  width: 200px;
+  height: 250px;
+  margin: 20px;
+  border-radius: 10px;
+  background-color: #439b256f;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  position: relative;
+  padding: 20px;
+  text-align: center;
+  transform: translateY(0);
+}
+
+.abilities .abilities-cards div h3 {
+  font-size: 1em;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.abilities .abilities-cards div p {
+  font-size: 0.8em;
+  line-height: 1.3;
+  color: #fff;
+  margin: 0;
+}
+
+.abilities .abilities-cards div:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.abilities .abilities-cards div:nth-child(2) {
+  margin-left: -50px;
+}
+
+.abilities .abilities-cards div:nth-child(3) {
+  margin-left: -50px;
+}
+
+.abilities .abilities-cards div:nth-child(4) {
+  margin-left: -50px;
+}
+@media (max-width: 1280px) {
+  .slogan,
+  .description,
+  .second,
+  .abilities {
+    width: 100%; /* Занимает всю ширину */
+    height: auto; /* Высота подстраивается под контент */
+    padding: 20px; /* Добавляем отступы для читаемости */
+    margin-left: 0; /* Убираем фиксированный отступ */
+    align-items: center; /* Центрируем элементы по горизонтали */
+    text-align: center;
+  }
+
+  .slogan-h1 {
+    font-size: 72px;
+  }
+
+  .description-h1,
+  .second-h1,
+  .abilities-h1 {
+    font-size: 48px;
+  }
+
+  .description-p {
+    max-width: 80%;
+  }
+
+  .cards {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .card {
+    width: 45%;
+    min-width: 250px;
+  }
+
+  .abilities .abilities-cards {
+    flex-wrap: wrap;
+  }
+
+  .abilities .abilities-cards div {
+    width: 45%;
+    min-width: 250px;
+    margin: 10px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .slogan-h1 {
+    font-size: 60px;
+  }
+
+  .description-h1,
+  .second-h1,
+  .abilities-h1 {
+    font-size: 40px;
+  }
+
+  .description-p {
+    font-size: 1.1em;
+  }
+
+  .abilities .abilities-cards {
+    flex-wrap: wrap;
+  }
+
+  .abilities .abilities-cards div {
+    width: 45%;
+    min-width: 250px;
+    margin: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    scroll-snap-type: none; /* Отключаем scroll-snap на маленьких экранах */
+  }
+
+  .slogan-h1 {
+    font-size: 48px;
+  }
+
+  .description-h1,
+  .second-h1,
+  .abilities-h1 {
+    font-size: 32px;
+  }
+
+  .description-p {
+    font-size: 1em;
+    max-width: 90%;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 80%;
+    margin: 10px 0;
+  }
+
+  .abilities .abilities-cards {
+    flex-direction: column;
+  }
+
+  .abilities .abilities-cards div {
+    width: 80%;
+    margin: 10px 0;
+  }
+
+  .abilities .abilities-cards div:nth-child(2),
+  .abilities .abilities-cards div:nth-child(3),
+  .abilities .abilities-cards div:nth-child(4) {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .slogan-h1 {
+    font-size: 36px;
+  }
+
+  .description-h1,
+  .second-h1,
+  .abilities-h1 {
+    font-size: 28px;
+  }
+
+  .description-p {
+    font-size: 0.9em;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .abilities .abilities-cards div {
+    width: 90%;
+  }
+
+  .slogan .prepare {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}
+
+/* Landscape orientation for mobile devices */
+@media (max-height: 500px) and (orientation: landscape) {
+  .slogan,
+  .description,
+  .second,
+  .abilities {
+    min-height: auto;
+    padding: 40px 0;
+  }
+
+  .slogan-h1 {
+    font-size: 40px;
+  }
+
+  .description-h1,
+  .second-h1,
+  .abilities-h1 {
+    font-size: 32px;
+  }
+
+  .cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: 45%;
+    min-width: 200px;
+  }
+}

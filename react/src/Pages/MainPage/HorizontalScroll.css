@@ -1,0 +1,39 @@
+.scroll-container {
+  width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+  cursor: grab;
+  user-select: none;
+  -webkit-overflow-scrolling: touch; /* For smooth scrolling on iOS */
+}
+
+.scroll-container:active {
+  cursor: grabbing;
+}
+
+.scroll-content {
+  display: inline-flex;
+}
+
+.scroll-item {
+  display: inline-block;
+  margin-right: 20px; /* Adjust spacing between items */
+  flex-shrink: 0;
+}
+
+.scroll-item img {
+  height: 300px; /* Adjust based on your needs */
+  width: auto;
+  max-width: 100%;
+  pointer-events: none;
+}
+
+/* Hide scrollbar */
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-container {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
